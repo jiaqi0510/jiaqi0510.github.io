@@ -30,3 +30,16 @@ cv:
     Research Experience:
       - bullet: "**Summer Research**, University of California, Los Angeles (2025). Advisor: [Prof. Matteo Pellegrini](https://scholar.google.com/citations?user=TT_duF0AAAAJ&hl=en)"
       - bullet: "**Undergraduate Research**, Center for Machine Learning Research, Peking University. Advisor: [Prof. Peijie Zhou](https://cliffzhou92.github.io)"
+
+    Publications:
+      - title: "Virtual Dynamics of Spatiotemporal Single-Cell Interactions"
+        publisher: bioRxiv
+        date: 2026-11
+        url: https://doi.org/10.64898/2026.11.04.764438
+        summary: "Zhenyi Zhang<sup>*</sup>, Zihan Wang<sup>*</sup>, Qinxue Tian<sup>*</sup>, Han Hou<sup>*</sup>, **Jiaqi Han**<sup>*</sup>, et al. (<sup>*</sup>equal contribution)"
+
+      - title: "MAGIC: Methylation Analysis with Genomic Inferred Contexts"
+        publisher: bioRxiv
+        date: 2025-11
+        url: https://www.biorxiv.org/content/10.1101/2025.11.19.689248
+        summary: "**Jiaqi Han**<sup>*</sup>, M. Thompson<sup>*</sup>, and M. Pellegrini (<sup>*</sup>equal contribution)"
